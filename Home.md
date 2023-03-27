@@ -1,1 +1,1 @@
-Welcome to the tohdoh wiki!
+https://user-images.githubusercontent.com/97990557/228040104-1b272f4e-7ee4-4b6f-89c8-9222333f1e79.mp4
